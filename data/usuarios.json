@@ -1,0 +1,12 @@
+[
+    {
+        "usuario": "admin",
+        "senha": "admin123",
+        "nivel": "admin"
+    },
+    {
+        "usuario": "atendente",
+        "senha": "1234",
+        "nivel": "atendente"
+    }
+]

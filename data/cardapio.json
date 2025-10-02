@@ -1,0 +1,9 @@
+[
+    {
+        "id": "xtudo",
+        "nome": "teste",
+        "preco": 11.0,
+        "estoque": 22,
+        "imagem": "teste.png"
+    }
+]

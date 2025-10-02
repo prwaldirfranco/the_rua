@@ -1,0 +1,62 @@
+[
+    {
+        "id": "726c9f0b-d79e-42f1-80d5-7698fd8ce340",
+        "data": "2025-10-02 16:55:56",
+        "itens": [
+            {
+                "nome": "teste",
+                "quantidade": 4,
+                "preco": 11.0
+            }
+        ],
+        "total": 44.0,
+        "entrega": false,
+        "endereco": "",
+        "contato": "",
+        "referencia": "",
+        "forma_pagamento": "Cartão",
+        "troco_para": null,
+        "status": "entregue",
+        "pronto_em": "2025-10-02T17:02:26.863069",
+        "entregue_em": "2025-10-02T17:06:41.338679"
+    },
+    {
+        "id": "8625009f-cae2-43f5-b15a-c795bc691d2a",
+        "data": "2025-10-02 17:26:58",
+        "itens": [
+            {
+                "nome": "teste",
+                "quantidade": 2,
+                "preco": 11.0
+            }
+        ],
+        "total": 22.0,
+        "entrega": false,
+        "endereco": "",
+        "contato": "",
+        "referencia": "",
+        "forma_pagamento": "Cartão",
+        "troco_para": null,
+        "status": "pronto",
+        "pronto_em": "2025-10-02T17:36:43.352043"
+    },
+    {
+        "id": "d437ca09-7f7f-436c-81db-c521b4a120b7",
+        "data": "2025-10-02 17:37:18",
+        "itens": [
+            {
+                "nome": "teste",
+                "quantidade": 3,
+                "preco": 11.0
+            }
+        ],
+        "total": 33.0,
+        "entrega": false,
+        "endereco": "",
+        "contato": "",
+        "referencia": "",
+        "forma_pagamento": "Cartão",
+        "troco_para": null,
+        "status": "em preparo"
+    }
+]

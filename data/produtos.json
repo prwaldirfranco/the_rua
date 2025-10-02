@@ -1,0 +1,8 @@
+[
+    {
+        "nome": "teste",
+        "preco": 11.0,
+        "estoque": 33,
+        "imagem": "teste.png"
+    }
+]
